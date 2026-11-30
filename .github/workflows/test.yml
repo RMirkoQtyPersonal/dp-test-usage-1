@@ -14,7 +14,7 @@ jobs:
         with:
           app-id: ${{ vars.MODULES_APP_ID }}
           private-key: ${{ secrets.MODULES_APP_KEY }}
-          owner: <org>
+          owner: ${{ github.repository_owner }}
           repositories: dp-terraform-modules
 
       - name: Configuro git
